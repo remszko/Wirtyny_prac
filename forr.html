@@ -1,24 +1,147 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="pl-PL">
 <head>
-    <meta charset="UTF-8">
-    <meta name="author" content="Remigiusz KJedamski 2f">
-    <title>Remigiusz Jedamski - Formularz</title>
-
-
-
+<meta charset="utf-8">
+<title>ZADANIE FORMULARZ</title>
 </head>
+<body>
+<h1>FORMULARZ ZGŁOSZENIOWY DO KONKURSU</h1>
+<form enctype="text/plain" action="mailto:remjeda4@edu.gdansk.pl" subject="formularz_dane" method="Post">
 
 
 
- <img src="formularz.jpg" width="467" >
+<table align="left" width="800">
+<tr>
+<td align="left">
+<input name="imie" size="20"><br>
+Imię
+</td>
 
-    <p><a href="menu.html"></a></p>
-
-    <br>
-   
-    <p><a href="index.html">Powrót do strony głównej</a></p>
 
 
+<td align="left">
+<input name="drugie" size="20" ><br>
+Drugie imię
+</td>
+
+
+<td align="left">
+<input name="nazwisko" size="20"><br>
+Nazwisko
+</td>
+</tr>
+<tr>
+<td align="left" valign="top">
+<br>
+<br>
+
+<input type="checkbox" name="konkurs biologiczny"> Konkurs biologiczny<br>
+<input type="checkbox" name="konkurs fizyczny" > Konkurs Fizyczny<br>
+<input type="checkbox" name="konkurs matematyczny" > Konkurs Matematyczny<br>
+<input type="checkbox" name="konkurs chemiczny" > Konkurs Chemiczny<br>
+<input type="checkbox" name="konkurs geograficzny" > Konkurs Geograficzny<br>
+<input type="checkbox" name="konkur s informatyczny" > Konkurs Informatyczny<br>
+</td>
+
+
+
+
+
+
+<td></td>
+<td align="left" valign="top">
+<br>
+Do jakiej szkoły uczęszczasz<br>
+<input type="checkbox" name="szkola" value="technikum"> Technikum<br>
+<input type="checkbox" name="szkola" value="liceum"> Liceum<br>
+<input type="checkbox" name="szkola" value="zawodowka"> Zawodówka<br>
+<br>
+Nazwa szkoły<br>
+<textarea name="nazwa_szkoly" rows="4" cols="25"></textarea>
+</td>
+</tr>
+
+
+
+
+
+
+
+<tr>
+<td align="left" valign="top">
+<br>
+Na jakim poziomie<br>
+oceniasz swoje umiejętności<br><br>
+<select name="umiejetnosci" size="5">
+<option value="slaby">BARDZO SŁABY</option>
+<option value="przecietny">PRZECIĘTNY</option>
+<option value="dobry">BARDZO DOBRY</option>
+<option value="pro">PROFESJONALISTA</option>
+</select>
+</td>
+
+
+
+
+
+<td></td>
+<td align="left" valign="top">
+<br>
+W której klasie jesteś<br>
+<input type="radio" name="klasa" value="1"> 1 klasa<br>
+<input type="radio" name="klasa" value="2"> 2 klasa<br>
+<input type="radio" name="klasa" value="3"> 3 klasa<br>
+<input type="radio" name="klasa" value="4"> 4 klasa<br>
+<input type="radio" name="klasa" value="5"> 5 klasa<br>
+</td>
+</tr>
+
+
+<tr>
+<td align="left" valign="top">
+<br>
+REGULAMIN<br>
+<table border="1" width="300">
+<tr>
+<td>
+ REGULAMIN KONKURSU<br>
+Warunkiem udziału w konkursie jest zaakceptowanie regulaminu.<br>
+$ZASADY <br>
+1. Zasady ogólne konkursu...
+</td>
+</tr>
+</table>
+
+
+
+
+<td align="left" valign="top">
+<br>
+<td align="left" valign="top">
+<br>
+Akceptacja regulaminu<br>
+<input type="checkbox" name="akceptacja T" > Akceptuję regulamin<br>
+<input type="checkbox" name="akceptacja N" "> Nie akceptuję regulaminu<br>
+<br><br>
+
+
+
+
+<TR height="100">
+<TD><buttononclick="alert('A kuku')" style="height:80px;width:300px"></button></TD>
+<TD><nobr><input type="reset" value="Reset" style="height:80px; width:150px"></TD>
+<TD><input type="submit" value"=Wyślijformularz" style="height:80px; width:150px"></TD>
+</TR>
+</TABLE>
+
+
+
+
+
+
+</td>
+</tr>
+</table>
+</form>
 </body>
 </html>
